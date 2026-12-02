@@ -7,7 +7,7 @@ name = "Youtarr"
 description.en = "Automatically download and organize YouTube channels and playlists for Plex, Jellyfin, Emby and Kodi"
 description.fr = "Télécharge et organise automatiquement des chaînes et playlists YouTube pour Plex, Jellyfin, Emby et Kodi"
 
-version = "1.97.1~ynh1"
+version = "1.97.2~ynh1"
 
 maintainers = ["bowgartfield"]
 
@@ -56,8 +56,8 @@ ram.runtime = "512M"
 [resources]
 
     [resources.sources.main]
-    url = "https://github.com/DialmasterOrg/Youtarr/archive/refs/tags/v1.97.1.tar.gz"
-    sha256 = "ca8a10ebe61ea8c3cc1413dbd100bed8d027b818c1c92d8a12e262709050133c"
+    url = "https://github.com/DialmasterOrg/Youtarr/archive/refs/tags/v1.97.2.tar.gz"
+    sha256 = "3a1044006f917ec39347e5e205e723a81cca29846cd7c28e72ceba7295d057b9"
     autoupdate.strategy = "latest_github_release"
 
     [resources.sources.yt-dlp]
