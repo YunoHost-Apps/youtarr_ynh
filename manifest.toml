@@ -7,7 +7,7 @@ name = "Youtarr"
 description.en = "Automatically download and organize YouTube channels and playlists for Plex, Jellyfin, Emby and Kodi"
 description.fr = "Télécharge et organise automatiquement des chaînes et playlists YouTube pour Plex, Jellyfin, Emby et Kodi"
 
-version = "1.97.2~ynh3"
+version = "1.97.2~ynh4"
 
 maintainers = ["bowgartfield"]
 
@@ -61,10 +61,10 @@ ram.runtime = "512M"
     autoupdate.strategy = "latest_github_release"
 
     [resources.sources.yt-dlp]
-    amd64.url = "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp_linux"
-    amd64.sha256 = "babeaad74de6d6457ea026b3934fff8de57e0d65a353d93895957af07c427046"
-    arm64.url = "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp_linux_aarch64"
-    arm64.sha256 = "08f4e51c5b8ed97db1a9ee4b0a30d4865472223f8ebb8684dc343f726e2cac31"
+    amd64.url = "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp_linux"
+    amd64.sha256 = "57fb976d662123be366065e364f0f4a8924007c2988c7b1ca3b309201333cc7a"
+    arm64.url = "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp_linux_aarch64"
+    arm64.sha256 = "13bfe554bc33a4c476a57f95484ddc3003a67d57381002ce2193005b84cbb81a"
     format = "whatever"
     extract = false
     rename = "yt-dlp"
